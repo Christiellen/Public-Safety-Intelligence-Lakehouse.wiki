@@ -1,4 +1,4 @@
-Welcome to the official technical documentation wiki for the **Public-Safety-Intelligence-Lakehouse** project. This space provides an in-depth breakdown of the architecture, data modeling decisions, engineering challenges resolved, and the comprehensive data dictionary.
+This space provides an in-depth breakdown of the architecture, data modeling decisions, engineering challenges resolved, and the comprehensive data dictionary.
 
 
 ## Navigation & Core Sections
